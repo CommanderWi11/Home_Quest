@@ -41,7 +41,8 @@ set -uo pipefail
 # dir that has none of scripts/ copied into it — can still resolve
 # `$REPO/scripts/idealista_detail.py` by absolute path. See research-prompt*.md's
 # Idealista-detail-page instructions.
-export REPO="/Users/openbob/Library/Mobile Documents/com~apple~CloudDocs/AI Coworking/01_Personal_HQ/Projects/Home_HQ/Home_Quest_QH"
+. "$HOME/.config/ai-coworking/paths.env" || { echo "FAIL paths.env missing"; exit 78; }
+export REPO="$MIOS_CODE/01_Personal_HQ/Projects/Home_HQ/Home_Quest_QH"
 LOG="$HOME/Library/Logs/home-quest-qh-daily.log"
 STATE_DIR="$REPO/.state"
 PY="$REPO/.venv/bin/python3"

@@ -1,0 +1,5 @@
+# Supabase anon key in docs/config.js: public by design (served by the public Pages site, RLS-protected).
+# Allowlisted 29/11/2026 for the private backup push (miOS Step 2).
+41e424ec798738fa20ab208b78931dcaa6b43b5b:docs/config.js:jwt:7
+919948958302e8b2a0010c7198d73aef004cf119:docs/config.js:jwt:2
+9f3c98981db92ab1cec392f797b40b44b367c9c2:docs/config.js:jwt:2

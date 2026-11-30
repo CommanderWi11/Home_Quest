@@ -132,9 +132,21 @@ def build_message(houses: list, today: str, mailbox: str) -> dict:
 # ------------------------------------------------------------------ config
 
 def load_env(env_file: Optional[Path] = None) -> dict:
-    """KEY=value pairs from the gitignored .env (# comments, optional quotes)."""
-    env_file = env_file or ENV_FILE
+    """KEY=value pairs: 1Password first (`cred env home-quest-qh`, 30/11/2026), then the
+    gitignored .env as a fallback (# comments, optional quotes). An explicit env_file skips 1Password."""
     out = {}
+    if env_file is None:
+        import json, subprocess
+        cred = Path.home() / ".config/ai-coworking/cred"
+        try:
+            r = subprocess.run([str(cred), "env", "home-quest-qh"], capture_output=True, text=True, timeout=60)
+            if r.returncode == 0:
+                out = {k: str(v) for k, v in json.loads(r.stdout).items()}
+        except (OSError, ValueError, subprocess.TimeoutExpired):
+            out = {}
+        if out:
+            return out
+    env_file = env_file or ENV_FILE
     if not env_file.exists():
         return out
     for line in env_file.read_text().splitlines():

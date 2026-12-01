@@ -8,7 +8,7 @@ cercanos de Las Palmas de Gran Canaria como alternativa solo si Tafira sola no d
 suficientes candidatos — y siempre marcados claramente como fuera de Tafira, nunca
 mezclados como si fueran de la zona principal.
 
-**Dashboard:** https://commanderwi11.github.io/Home_Quest_QH/
+**Dashboard:** https://commanderwi11.github.io/Home_Quest/
 
 Cada día a las 03:00 el pipeline busca, investiga a fondo los candidatos serios, y
 publica las 5 mejores **de hoy**. No hay archivo por semanas: un ganador que deja

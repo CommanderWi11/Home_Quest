@@ -1,4 +1,4 @@
--- Home_Quest_QH — Supabase schema.
+-- Home_Quest — Supabase schema.
 --
 -- WHY THIS FILE EXISTS: on 2026-07-13 the project this dashboard pointed at
 -- (voirsxfjdayhhvwviaqt.supabase.co) had been deleted — the hostname returned

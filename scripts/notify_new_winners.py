@@ -42,7 +42,7 @@ ENV_FILE = Path(__file__).parent.parent / ".env"
 SETTINGS_FILES = (Path.home() / ".claude.json", Path.home() / ".claude" / "settings.json")
 MCP_SERVER = "gmail-personal"
 MCP_TIMEOUT = 90  # seconds for the whole initialize -> send exchange
-DASHBOARD = "https://commanderwi11.github.io/Home_Quest_QH/"
+DASHBOARD = "https://commanderwi11.github.io/Home_Quest/"
 
 
 # ------------------------------------------------------------------ markers

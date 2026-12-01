@@ -14,7 +14,7 @@ see tracks.py).
 Idealista's DataDome protection is aggressive, so this connects to an
 already-authenticated Chrome session over CDP (see
 `_connect_idealista_browser`) rather than launching a fresh headless context —
-mirroring the working pattern in the sibling project `Assets_HQ/BSA_Options`.
+mirroring the working pattern in the sibling project `Assets/BSA_Options`.
 
 Discarded listings (the trash-can button -> Supabase `house_hidden`) are excluded
 here, so a discard means "never searched again", not merely "hidden in the UI".

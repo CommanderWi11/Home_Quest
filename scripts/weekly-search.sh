@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Home_Quest_QH — refreshes today's listings for BOTH nightly search tracks:
+# Home_Quest — refreshes today's listings for BOTH nightly search tracks:
 #   tafira  Tafira + thin LPGC-city fallback, >=3 bedrooms      (see tracks.py)
 #   gc      Rest of Gran Canaria (excluding Tafira), >=4 bedrooms
 # Schedule: 03:00 local, via
@@ -42,7 +42,7 @@ set -uo pipefail
 # `$REPO/scripts/idealista_detail.py` by absolute path. See research-prompt*.md's
 # Idealista-detail-page instructions.
 . "$HOME/.config/ai-coworking/paths.env" || { echo "FAIL paths.env missing"; exit 78; }
-export REPO="$MIOS_CODE/01_Personal_HQ/Projects/Home_HQ/Home_Quest_QH"
+export REPO="$MIOS_CODE/01_Personal_HQ/Projects/Home/Home_Quest"
 LOG="$HOME/Library/Logs/home-quest-qh-daily.log"
 STATE_DIR="$REPO/.state"
 PY="$REPO/.venv/bin/python3"

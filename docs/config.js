@@ -1,4 +1,4 @@
-// Home_Quest_QH's own Supabase project (created 2026-08-26, org igjhbultdkahkinwjcou,
+// Home_Quest's own Supabase project (created 2026-08-26, org igjhbultdkahkinwjcou,
 // region eu-west-3), house_stars/house_hidden tables per docs/supabase-setup.sql.
 // This anon key is public by design — it ships to every dashboard visitor, and access
 // control is the permissive RLS policy documented in supabase-setup.sql, not secrecy
